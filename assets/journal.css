@@ -1,0 +1,51 @@
+:root { --bg:#0f1419; --panel:#161c24; --line:#243041; --field:#0c1117; --text:#e6edf3; --muted:#8b98a8; --accent:#6d7cff; --danger:#ff6b6b; --ok:#3ecf8e; --err:#ff7b72; }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+        [v-cloak] { display: none; }
+        .page { max-width: 1100px; margin: 0 auto; padding: 32px 24px 64px; }
+        .topbar { position: sticky; top: 0; z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line); }
+        .topbar-inner { max-width: 1100px; height: 56px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; gap: 28px; }
+        .brand { font-weight: 700; }
+        .menu { display: flex; height: 100%; }
+        .menu a { display: flex; align-items: center; padding: 0 14px; color: var(--muted); text-decoration: none; border-bottom: 2px solid transparent; }
+        .menu a:hover { color: var(--text); }
+        .menu a.active { color: var(--text); border-bottom-color: var(--accent); }
+        
+        .page-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 20px; }
+        h1 { margin: 0; font-size: 24px; font-weight: 650; }
+        .muted { color: var(--muted); font-size: 14px; }
+        .alert { margin-bottom: 20px; padding: 12px 16px; border-radius: 8px; font-weight: 500; }
+        .alert.ok { background: rgba(62,207,142,.12); color: var(--ok); }
+        .alert.err { background: rgba(255,123,114,.12); color: var(--err); }
+        .card { margin-bottom: 20px; padding: 20px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+        .card-title { margin: 0 0 16px; font-size: 13px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+        .form-row { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-end; }
+        .field { display: flex; flex-direction: column; gap: 6px; min-width: 0; flex: 1 1 220px; }
+        .field.narrow { flex: 0 0 120px; }
+        .field > span { font-size: 13px; color: var(--muted); }
+        input, select { width: 100%; height: 38px; padding: 0 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--field); color: var(--text); font: inherit; }
+        input:focus, select:focus { outline: none; border-color: var(--accent); }
+        input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
+        input[type="number"]::-webkit-inner-spin-button, input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+        .btn { height: 36px; padding: 0 14px; border: 1px solid var(--line); border-radius: 8px; background: transparent; color: var(--text); font: inherit; cursor: pointer; white-space: nowrap; }
+        .btn:hover { border-color: var(--muted); }
+        .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+        .btn.danger { color: var(--danger); }
+        .btn.danger:hover { border-color: var(--danger); }
+        .table-wrap { overflow-x: auto; }
+        .tbl { width: 100%; border-collapse: collapse; }
+        .tbl th, .tbl td { padding: 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid var(--line); }
+        .tbl tbody tr:last-child td { border-bottom: 0; }
+        .tbl tbody tr:hover { background: rgba(255,255,255,.02); }
+        .tbl tbody tr.editing { background: rgba(109,124,255,.08); }
+        .tbl th { font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
+        .tbl th.sortable { cursor: pointer; user-select: none; }
+        .tbl th.sortable:hover, .tbl th.sortable.active { color: var(--text); }
+        .tbl td.wrap { white-space: normal; overflow-wrap: anywhere; }
+        .tbl td.num { width: 70px; color: var(--muted); font-variant-numeric: tabular-nums; }
+        .tbl td.actions { width: 1%; white-space: nowrap; text-align: right; }
+        .tbl td.actions .btn + .btn { margin-left: 8px; }
+        .tbl td input.narrow { width: 90px; }
+        .empty { text-align: center; color: var(--muted); padding: 28px 12px; }
+        .hint { margin: 14px 0 0; color: var(--muted); font-size: 13px; }
+        .arrow { margin-left: 4px; font-size: 11px; }
